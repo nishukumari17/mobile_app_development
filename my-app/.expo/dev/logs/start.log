@@ -1,0 +1,463 @@
+{"_e":"root:init","_t":1779854676325,"format":"v0-jsonl","version":"56.1.12"}
+{"_e":"env:mode","_t":1779854676326,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1779854676328,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1779854676573,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1779854676970,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1779854683364,"atlas":false,"workers":6,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1779854741585,"id":"5","platform":"android","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1779854741585,"id":"5","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1779854741590,"id":"5","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1779854742183,"id":"5","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1779854742297,"id":"5","progress":0.09,"total":7,"current":3}
+{"_e":"metro:bundling:progress","_t":1779854742422,"id":"5","progress":0.25,"total":10,"current":5}
+{"_e":"metro:bundling:progress","_t":1779854742598,"id":"5","progress":0.36,"total":10,"current":6}
+{"_e":"metro:bundling:progress","_t":1779854742997,"id":"5","progress":0.48999999999999994,"total":10,"current":7}
+{"_e":"metro:bundling:progress","_t":1779854743098,"id":"5","progress":0.48999999999999994,"total":23,"current":12}
+{"_e":"metro:bundling:progress","_t":1779854743220,"id":"5","progress":0.48999999999999994,"total":49,"current":18}
+{"_e":"metro:bundling:progress","_t":1779854743325,"id":"5","progress":0.48999999999999994,"total":161,"current":32}
+{"_e":"metro:bundling:progress","_t":1779854743427,"id":"5","progress":0.48999999999999994,"total":165,"current":44}
+{"_e":"metro:bundling:progress","_t":1779854743553,"id":"5","progress":0.48999999999999994,"total":165,"current":48}
+{"_e":"metro:bundling:progress","_t":1779854743564,"id":"5","progress":0.48999999999999994,"total":165,"current":49}
+{"_e":"metro:bundling:progress","_t":1779854743665,"id":"5","progress":0.48999999999999994,"total":175,"current":55}
+{"_e":"metro:bundling:progress","_t":1779854743779,"id":"5","progress":0.48999999999999994,"total":192,"current":66}
+{"_e":"metro:bundling:progress","_t":1779854743903,"id":"5","progress":0.48999999999999994,"total":199,"current":71}
+{"_e":"metro:bundling:progress","_t":1779854744003,"id":"5","progress":0.48999999999999994,"total":213,"current":76}
+{"_e":"metro:bundling:progress","_t":1779854744109,"id":"5","progress":0.48999999999999994,"total":229,"current":89}
+{"_e":"metro:bundling:progress","_t":1779854744212,"id":"5","progress":0.48999999999999994,"total":250,"current":110}
+{"_e":"metro:bundling:progress","_t":1779854744312,"id":"5","progress":0.48999999999999994,"total":266,"current":134}
+{"_e":"metro:bundling:progress","_t":1779854744414,"id":"5","progress":0.48999999999999994,"total":276,"current":150}
+{"_e":"metro:bundling:progress","_t":1779854744524,"id":"5","progress":0.48999999999999994,"total":297,"current":177}
+{"_e":"metro:bundling:progress","_t":1779854744624,"id":"5","progress":0.48999999999999994,"total":319,"current":197}
+{"_e":"metro:bundling:progress","_t":1779854744730,"id":"5","progress":0.48999999999999994,"total":332,"current":214}
+{"_e":"metro:bundling:progress","_t":1779854744830,"id":"5","progress":0.48999999999999994,"total":367,"current":235}
+{"_e":"metro:bundling:progress","_t":1779854744930,"id":"5","progress":0.48999999999999994,"total":397,"current":256}
+{"_e":"metro:bundling:progress","_t":1779854745031,"id":"5","progress":0.48999999999999994,"total":414,"current":274}
+{"_e":"metro:bundling:progress","_t":1779854745132,"id":"5","progress":0.48999999999999994,"total":426,"current":289}
+{"_e":"metro:bundling:progress","_t":1779854745239,"id":"5","progress":0.48999999999999994,"total":432,"current":300}
+{"_e":"metro:bundling:progress","_t":1779854745341,"id":"5","progress":0.48999999999999994,"total":446,"current":312}
+{"_e":"metro:bundling:progress","_t":1779854745451,"id":"5","progress":0.5303991547660974,"total":449,"current":327}
+{"_e":"metro:bundling:progress","_t":1779854745551,"id":"5","progress":0.5723251417769376,"total":460,"current":348}
+{"_e":"metro:bundling:progress","_t":1779854745653,"id":"5","progress":0.6071850227694384,"total":462,"current":360}
+{"_e":"metro:bundling:progress","_t":1779854745755,"id":"5","progress":0.6637961218836566,"total":475,"current":387}
+{"_e":"metro:bundling:progress","_t":1779854745856,"id":"5","progress":0.7049001736111111,"total":480,"current":403}
+{"_e":"metro:bundling:progress","_t":1779854745957,"id":"5","progress":0.7401571899227982,"total":494,"current":425}
+{"_e":"metro:bundling:progress","_t":1779854746057,"id":"5","progress":0.7596784205665491,"total":514,"current":448}
+{"_e":"metro:bundling:progress","_t":1779854746166,"id":"5","progress":0.8051236404062256,"total":516,"current":463}
+{"_e":"metro:bundling:progress","_t":1779854746266,"id":"5","progress":0.8133997864008544,"total":530,"current":478}
+{"_e":"metro:bundling:progress","_t":1779854746378,"id":"5","progress":0.8457122892829069,"total":535,"current":492}
+{"_e":"metro:bundling:progress","_t":1779854746479,"id":"5","progress":0.8704160294622514,"total":537,"current":501}
+{"_e":"metro:bundling:progress","_t":1779854746586,"id":"5","progress":0.8704160294622514,"total":552,"current":510}
+{"_e":"metro:bundling:progress","_t":1779854746692,"id":"5","progress":0.8704160294622514,"total":557,"current":516}
+{"_e":"metro:bundling:progress","_t":1779854746792,"id":"5","progress":0.8704160294622514,"total":565,"current":525}
+{"_e":"metro:bundling:progress","_t":1779854746900,"id":"5","progress":0.8945455768008216,"total":572,"current":541}
+{"_e":"metro:bundling:progress","_t":1779854747004,"id":"5","progress":0.9188166125265107,"total":579,"current":555}
+{"_e":"metro:bundling:progress","_t":1779854747110,"id":"5","progress":0.9357736682372669,"total":582,"current":563}
+{"_e":"metro:bundling:progress","_t":1779854747219,"id":"5","progress":0.9696220324864641,"total":588,"current":579}
+{"_e":"metro:bundling:progress","_t":1779854747318,"id":"5","progress":0.9932203585254279,"total":589,"current":587}
+{"_e":"metro:bundling:progress","_t":1779854748107,"id":"5","progress":0.996607296762087,"total":589,"current":588}
+{"_e":"metro:bundling:progress","_t":1779854748218,"id":"5","progress":0.996607296762087,"total":611,"current":594}
+{"_e":"metro:bundling:progress","_t":1779854748318,"id":"5","progress":0.996607296762087,"total":652,"current":622}
+{"_e":"metro:bundling:progress","_t":1779854748420,"id":"5","progress":0.996607296762087,"total":665,"current":636}
+{"_e":"metro:bundling:progress","_t":1779854748520,"id":"5","progress":0.996607296762087,"total":676,"current":653}
+{"_e":"metro:bundling:progress","_t":1779854748620,"id":"5","progress":0.996607296762087,"total":682,"current":676}
+{"_e":"metro:bundling:progress","_t":1779854748738,"id":"5","progress":0.9970695986446625,"total":682,"current":681}
+{"_e":"metro:bundling:progress","_t":1779854749520,"id":"5","progress":0.999,"total":682,"current":682}
+{"_e":"metro:bundling:progress","_t":1779854749620,"id":"5","progress":0.999,"total":693,"current":693}
+{"_e":"metro:bundling:done","_t":1779854749905,"id":"5","total":693,"ms":8319.7312}
+{"_e":"metro:bundling:started","_t":1779854809799,"id":"6","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1779854809799,"id":"6","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1779854809801,"id":"6","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1779854809901,"id":"6","progress":0.5892184090458242,"total":142,"current":109}
+{"_e":"metro:bundling:progress","_t":1779854810015,"id":"6","progress":0.999,"total":211,"current":211}
+{"_e":"metro:bundling:done","_t":1779854810040,"id":"6","total":211,"ms":241.5005}
+{"_e":"metro:client_log","_t":1779854810206,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1779854810207,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:bundling:started","_t":1779854821266,"id":"8","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1779854821266,"id":"8","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1779854821278,"id":"8","total":1,"ms":12.589}
+{"_e":"metro:client_log","_t":1779854821398,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1779854821399,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"root:init","_t":1779883749910,"format":"v0-jsonl","version":"56.1.12"}
+{"_e":"env:mode","_t":1779883749911,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1779883749915,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1779883750404,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1779883751159,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1779883761308,"atlas":false,"workers":6,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1779883770820,"id":"1","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1779883770821,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1779883770833,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1779883770934,"id":"1","progress":0.40695600475624266,"total":58,"current":37}
+{"_e":"metro:bundling:progress","_t":1779883771035,"id":"1","progress":0.6694214876033059,"total":110,"current":90}
+{"_e":"metro:bundling:progress","_t":1779883771136,"id":"1","progress":0.765625,"total":152,"current":133}
+{"_e":"metro:bundling:progress","_t":1779883771252,"id":"1","progress":0.9888580256546299,"total":179,"current":178}
+{"_e":"metro:bundling:progress","_t":1779883772079,"id":"1","progress":0.999,"total":179,"current":179}
+{"_e":"metro:bundling:progress","_t":1779883772179,"id":"1","progress":0.999,"total":212,"current":208}
+{"_e":"metro:bundling:done","_t":1779883772252,"id":"1","total":212,"ms":1431.0492}
+{"_e":"metro:client_log","_t":1779883772585,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1779883772586,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1779883956551,"level":"error","data":["Unexpected text node: Vi. A text node cannot be a child of a <View>."]}
+{"_e":"metro:client_log","_t":1779883958552,"level":"error","data":["Unexpected text node: View. A text node cannot be a child of a <View>."]}
+{"_e":"root:init","_t":1780022076862,"format":"v0-jsonl","version":"56.1.12"}
+{"_e":"env:mode","_t":1780022076863,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1780022076866,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1780022077249,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1780022077754,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1780022085597,"atlas":false,"workers":6,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1780022214587,"id":"1","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780022214587,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022214600,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022214699,"id":"1","progress":0.30250000000000005,"total":80,"current":44}
+{"_e":"metro:bundling:progress","_t":1780022214799,"id":"1","progress":0.5699750010964431,"total":151,"current":114}
+{"_e":"metro:bundling:progress","_t":1780022214904,"id":"1","progress":0.9705175963140869,"total":202,"current":199}
+{"_e":"metro:bundling:done","_t":1780022214960,"id":"1","total":202,"ms":373.4662}
+{"_e":"metro:client_log","_t":1780022215107,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780022215108,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:bundling:failed","_t":1780022300384,"id":null,"message":"Unable to resolve \"../../assets/pattern.jpg\" from \"app\\login.tsx\"\n  31 |       >\n  32 |         <ImageBackground\n> 33 |           source={require(\"../../assets/pattern.jpg\")}\n     |                            ^\n  34 |           style={styles.topSection}\n  35 |           imageStyle={styles.backgroundImage}\n  36 |         >","importStack":"\u001b[1mImport stack:\u001b[22m\n\n\u001b[90m \u001b[39mapp\\login.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"../../assets/pattern.jpg\"\u001b[39m\n\n\u001b[90m \u001b[39mapp\\index.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./login\"\u001b[39m\n\n\u001b[90m \u001b[39mApp.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./app/index\"\u001b[39m\n\n\u001b[90m \u001b[39mindex.ts\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./App\"\u001b[39m\n\n\u001b[90m \u001b[39m\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./index.ts\"\u001b[39m\n","filename":null,"targetModuleName":"../../assets/pattern.jpg","originModulePath":"app\\login.tsx"}
+{"_e":"metro:bundling:failed","_t":1780022300412,"id":null,"message":"Unable to resolve \"../../assets/pattern.jpg\" from \"app\\login.tsx\"\n  31 |       >\n  32 |         <ImageBackground\n> 33 |           source={require(\"../../assets/pattern.jpg\")}\n     |                            ^\n  34 |           style={styles.topSection}\n  35 |           imageStyle={styles.backgroundImage}\n  36 |         >","importStack":"\u001b[1mImport stack:\u001b[22m\n\n\u001b[90m \u001b[39mapp\\login.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"../../assets/pattern.jpg\"\u001b[39m\n\n\u001b[90m \u001b[39mapp\\index.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./login\"\u001b[39m\n\n\u001b[90m \u001b[39mApp.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./app/index\"\u001b[39m\n\n\u001b[90m \u001b[39mindex.ts\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./App\"\u001b[39m\n\n\u001b[90m \u001b[39m\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./index.ts\"\u001b[39m\n","filename":null,"targetModuleName":"../../assets/pattern.jpg","originModulePath":"app\\login.tsx"}
+{"_e":"metro:bundling:failed","_t":1780022300574,"id":null,"message":"Unable to resolve \"../../assets/pattern.jpg\" from \"app\\login.tsx\"\n  31 |       >\n  32 |         <ImageBackground\n> 33 |           source={require(\"../../assets/pattern.jpg\")}\n     |                            ^\n  34 |           style={styles.topSection}\n  35 |           imageStyle={styles.backgroundImage}\n  36 |         >","importStack":"\u001b[1mImport stack:\u001b[22m\n\n\u001b[90m \u001b[39mapp\\login.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"../../assets/pattern.jpg\"\u001b[39m\n\n\u001b[90m \u001b[39mapp\\index.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./login\"\u001b[39m\n\n\u001b[90m \u001b[39mApp.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./app/index\"\u001b[39m\n\n\u001b[90m \u001b[39mindex.ts\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./App\"\u001b[39m\n\n\u001b[90m \u001b[39m\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./index.ts\"\u001b[39m\n","filename":null,"targetModuleName":"../../assets/pattern.jpg","originModulePath":"app\\login.tsx"}
+{"_e":"metro:bundling:started","_t":1780022301922,"id":"3","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780022301922,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022301923,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:failed","_t":1780022301949,"id":"3","message":"Unable to resolve \"../../assets/pattern.jpg\" from \"app\\login.tsx\"\n  31 |       >\n  32 |         <ImageBackground\n> 33 |           source={require(\"../../assets/pattern.jpg\")}\n     |                            ^\n  34 |           style={styles.topSection}\n  35 |           imageStyle={styles.backgroundImage}\n  36 |         >","importStack":"\u001b[1mImport stack:\u001b[22m\n\n\u001b[90m \u001b[39mapp\\login.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"../../assets/pattern.jpg\"\u001b[39m\n\n\u001b[90m \u001b[39mapp\\index.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./login\"\u001b[39m\n\n\u001b[90m \u001b[39mApp.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./app/index\"\u001b[39m\n\n\u001b[90m \u001b[39mindex.ts\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./App\"\u001b[39m\n\n\u001b[90m \u001b[39m\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./index.ts\"\u001b[39m\n","filename":null,"targetModuleName":"../../assets/pattern.jpg","originModulePath":"app\\login.tsx"}
+{"_e":"metro:bundling:started","_t":1780022304716,"id":"5","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780022304717,"id":"5","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022304717,"id":"5","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:failed","_t":1780022304729,"id":"5","message":"Unable to resolve \"../../assets/pattern.jpg\" from \"app\\login.tsx\"\n  31 |       >\n  32 |         <ImageBackground\n> 33 |           source={require(\"../../assets/pattern.jpg\")}\n     |                            ^\n  34 |           style={styles.topSection}\n  35 |           imageStyle={styles.backgroundImage}\n  36 |         >","importStack":"\u001b[1mImport stack:\u001b[22m\n\n\u001b[90m \u001b[39mapp\\login.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"../../assets/pattern.jpg\"\u001b[39m\n\n\u001b[90m \u001b[39mapp\\index.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./login\"\u001b[39m\n\n\u001b[90m \u001b[39mApp.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./app/index\"\u001b[39m\n\n\u001b[90m \u001b[39mindex.ts\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./App\"\u001b[39m\n\n\u001b[90m \u001b[39m\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./index.ts\"\u001b[39m\n","filename":null,"targetModuleName":"../../assets/pattern.jpg","originModulePath":"app\\login.tsx"}
+{"_e":"root:init","_t":1780022353715,"format":"v0-jsonl","version":"56.1.12"}
+{"_e":"env:mode","_t":1780022353716,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1780022353719,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1780022354013,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1780022354378,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1780022360560,"atlas":false,"workers":6,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1780022373509,"id":"1","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780022373509,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022373514,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022374175,"id":"1","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1780022374277,"id":"1","progress":0.010000000000000002,"total":3,"current":1}
+{"_e":"metro:bundling:progress","_t":1780022374352,"id":"1","progress":0.04000000000000001,"total":3,"current":2}
+{"_e":"metro:bundling:progress","_t":1780022374466,"id":"1","progress":0.09,"total":10,"current":3}
+{"_e":"metro:bundling:progress","_t":1780022374501,"id":"1","progress":0.16000000000000003,"total":10,"current":4}
+{"_e":"metro:bundling:progress","_t":1780022374604,"id":"1","progress":0.16000000000000003,"total":23,"current":7}
+{"_e":"metro:bundling:progress","_t":1780022374732,"id":"1","progress":0.16000000000000003,"total":27,"current":9}
+{"_e":"metro:bundling:progress","_t":1780022374833,"id":"1","progress":0.16000000000000003,"total":33,"current":13}
+{"_e":"metro:bundling:progress","_t":1780022374944,"id":"1","progress":0.37345679012345684,"total":36,"current":22}
+{"_e":"metro:bundling:progress","_t":1780022375057,"id":"1","progress":0.45562500000000006,"total":40,"current":27}
+{"_e":"metro:bundling:progress","_t":1780022375163,"id":"1","progress":0.47097270280661285,"total":51,"current":35}
+{"_e":"metro:bundling:progress","_t":1780022375265,"id":"1","progress":0.5173899661434288,"total":57,"current":41}
+{"_e":"metro:bundling:progress","_t":1780022375367,"id":"1","progress":0.5682840236686391,"total":65,"current":49}
+{"_e":"metro:bundling:progress","_t":1780022375468,"id":"1","progress":0.6755488834678175,"total":73,"current":60}
+{"_e":"metro:bundling:progress","_t":1780022375583,"id":"1","progress":0.6755488834678175,"total":122,"current":71}
+{"_e":"metro:bundling:progress","_t":1780022375682,"id":"1","progress":0.6755488834678175,"total":126,"current":86}
+{"_e":"metro:bundling:progress","_t":1780022375787,"id":"1","progress":0.6755488834678175,"total":140,"current":100}
+{"_e":"metro:bundling:progress","_t":1780022375889,"id":"1","progress":0.6755488834678175,"total":147,"current":118}
+{"_e":"metro:bundling:progress","_t":1780022375994,"id":"1","progress":0.6755488834678175,"total":156,"current":127}
+{"_e":"metro:bundling:progress","_t":1780022376101,"id":"1","progress":0.70140625,"total":160,"current":134}
+{"_e":"metro:bundling:progress","_t":1780022376203,"id":"1","progress":0.7924087005913997,"total":173,"current":154}
+{"_e":"metro:bundling:progress","_t":1780022376312,"id":"1","progress":0.8925551723085376,"total":181,"current":171}
+{"_e":"metro:bundling:progress","_t":1780022376418,"id":"1","progress":0.9589787645305915,"total":193,"current":189}
+{"_e":"metro:bundling:progress","_t":1780022376522,"id":"1","progress":0.9589787645305915,"total":208,"current":196}
+{"_e":"metro:bundling:progress","_t":1780022376628,"id":"1","progress":0.990632370120567,"total":213,"current":212}
+{"_e":"metro:bundling:progress","_t":1780022378041,"id":"1","progress":0.999,"total":213,"current":213}
+{"_e":"metro:bundling:failed","_t":1780022378114,"id":"1","message":"Unable to resolve \"../../assets/pattern.jpg\" from \"app\\login.tsx\"\n  31 |       >\n  32 |         <ImageBackground\n> 33 |           source={require(\"../../assets/pattern.jpg\")}\n     |                            ^\n  34 |           style={styles.topSection}\n  35 |           imageStyle={styles.backgroundImage}\n  36 |         >","importStack":"\u001b[1mImport stack:\u001b[22m\n\n\u001b[90m \u001b[39mapp\\login.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"../../assets/pattern.jpg\"\u001b[39m\n\n\u001b[90m \u001b[39mapp\\index.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./login\"\u001b[39m\n\n\u001b[90m \u001b[39mApp.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./app/index\"\u001b[39m\n\n\u001b[90m \u001b[39mindex.ts\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./App\"\u001b[39m\n\n\u001b[90m \u001b[39m\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./index.ts\"\u001b[39m\n","filename":null,"targetModuleName":"../../assets/pattern.jpg","originModulePath":"app\\login.tsx"}
+{"_e":"metro:bundling:started","_t":1780022381069,"id":"3","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780022381070,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022381071,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022381172,"id":"3","progress":0.42798497685387366,"total":107,"current":70}
+{"_e":"metro:bundling:progress","_t":1780022381272,"id":"3","progress":0.9716326530612246,"total":210,"current":207}
+{"_e":"metro:bundling:failed","_t":1780022381321,"id":"3","message":"Unable to resolve \"../../assets/pattern.jpg\" from \"app\\login.tsx\"\n  31 |       >\n  32 |         <ImageBackground\n> 33 |           source={require(\"../../assets/pattern.jpg\")}\n     |                            ^\n  34 |           style={styles.topSection}\n  35 |           imageStyle={styles.backgroundImage}\n  36 |         >","importStack":"\u001b[1mImport stack:\u001b[22m\n\n\u001b[90m \u001b[39mapp\\login.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"../../assets/pattern.jpg\"\u001b[39m\n\n\u001b[90m \u001b[39mapp\\index.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./login\"\u001b[39m\n\n\u001b[90m \u001b[39mApp.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./app/index\"\u001b[39m\n\n\u001b[90m \u001b[39mindex.ts\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./App\"\u001b[39m\n\n\u001b[90m \u001b[39m\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./index.ts\"\u001b[39m\n","filename":null,"targetModuleName":"../../assets/pattern.jpg","originModulePath":"app\\login.tsx"}
+{"_e":"metro:bundling:started","_t":1780022384678,"id":"5","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780022384678,"id":"5","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022384680,"id":"5","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022384804,"id":"5","progress":0.990632370120567,"total":213,"current":212}
+{"_e":"metro:bundling:failed","_t":1780022384812,"id":"5","message":"Unable to resolve \"../../assets/pattern.jpg\" from \"app\\login.tsx\"\n  31 |       >\n  32 |         <ImageBackground\n> 33 |           source={require(\"../../assets/pattern.jpg\")}\n     |                            ^\n  34 |           style={styles.topSection}\n  35 |           imageStyle={styles.backgroundImage}\n  36 |         >","importStack":"\u001b[1mImport stack:\u001b[22m\n\n\u001b[90m \u001b[39mapp\\login.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"../../assets/pattern.jpg\"\u001b[39m\n\n\u001b[90m \u001b[39mapp\\index.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./login\"\u001b[39m\n\n\u001b[90m \u001b[39mApp.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./app/index\"\u001b[39m\n\n\u001b[90m \u001b[39mindex.ts\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./App\"\u001b[39m\n\n\u001b[90m \u001b[39m\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./index.ts\"\u001b[39m\n","filename":null,"targetModuleName":"../../assets/pattern.jpg","originModulePath":"app\\login.tsx"}
+{"_e":"metro:bundling:started","_t":1780022386021,"id":"7","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780022386021,"id":"7","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022386024,"id":"7","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022386145,"id":"7","progress":0.990632370120567,"total":213,"current":212}
+{"_e":"metro:bundling:failed","_t":1780022386151,"id":"7","message":"Unable to resolve \"../../assets/pattern.jpg\" from \"app\\signup.tsx\"\n  33 |       >\n  34 |         <ImageBackground\n> 35 |           source={require(\"../../assets/pattern.jpg\")}\n     |                            ^\n  36 |           style={styles.topSection}\n  37 |           imageStyle={styles.backgroundImage}\n  38 |         >","importStack":"\u001b[1mImport stack:\u001b[22m\n\n\u001b[90m \u001b[39mapp\\signup.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"../../assets/pattern.jpg\"\u001b[39m\n\n\u001b[90m \u001b[39mapp\\index.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./signup\"\u001b[39m\n\n\u001b[90m \u001b[39mApp.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./app/index\"\u001b[39m\n\n\u001b[90m \u001b[39mindex.ts\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./App\"\u001b[39m\n\n\u001b[90m \u001b[39m\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./index.ts\"\u001b[39m\n","filename":null,"targetModuleName":"../../assets/pattern.jpg","originModulePath":"app\\signup.tsx"}
+{"_e":"metro:bundling:started","_t":1780022487020,"id":"9","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780022487021,"id":"9","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022487023,"id":"9","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022487126,"id":"9","progress":0.38046991003581093,"total":107,"current":66}
+{"_e":"metro:bundling:progress","_t":1780022487226,"id":"9","progress":0.7770714943509804,"total":211,"current":186}
+{"_e":"metro:bundling:progress","_t":1780022487328,"id":"9","progress":0.9111570247933886,"total":220,"current":210}
+{"_e":"metro:bundling:progress","_t":1780022487429,"id":"9","progress":0.9111570247933886,"total":273,"current":235}
+{"_e":"metro:bundling:progress","_t":1780022487531,"id":"9","progress":0.9111570247933886,"total":287,"current":253}
+{"_e":"metro:bundling:progress","_t":1780022487634,"id":"9","progress":0.9391008608778829,"total":291,"current":282}
+{"_e":"metro:bundling:progress","_t":1780022487734,"id":"9","progress":0.9420415224913494,"total":306,"current":297}
+{"_e":"metro:bundling:progress","_t":1780022487841,"id":"9","progress":0.9869708231876629,"total":306,"current":304}
+{"_e":"metro:bundling:progress","_t":1780022487945,"id":"9","progress":0.9869708231876629,"total":315,"current":312}
+{"_e":"metro:bundling:failed","_t":1780022488003,"id":"9","message":"Unable to resolve \"../../assets/pattern.jpg\" from \"app\\login.tsx\"\n  31 |       >\n  32 |         <ImageBackground\n> 33 |           source={require(\"../../assets/pattern.jpg\")}\n     |                            ^\n  34 |           style={styles.topSection}\n  35 |           imageStyle={styles.backgroundImage}\n  36 |         >","importStack":"\u001b[1mImport stack:\u001b[22m\n\n\u001b[90m \u001b[39mapp\\login.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"../../assets/pattern.jpg\"\u001b[39m\n\n\u001b[90m \u001b[39mapp\\index.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./login\"\u001b[39m\n\n\u001b[90m \u001b[39mApp.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./app/index\"\u001b[39m\n\n\u001b[90m \u001b[39mindex.ts\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./App\"\u001b[39m\n\n\u001b[90m \u001b[39m\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./index.ts\"\u001b[39m\n","filename":null,"targetModuleName":"../../assets/pattern.jpg","originModulePath":"app\\login.tsx"}
+{"_e":"metro:bundling:started","_t":1780022490202,"id":"b","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780022490202,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022490204,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022490304,"id":"b","progress":0.47562425683709875,"total":174,"current":120}
+{"_e":"metro:bundling:progress","_t":1780022490429,"id":"b","progress":0.9475502477897596,"total":301,"current":293}
+{"_e":"metro:bundling:failed","_t":1780022490459,"id":"b","message":"Unable to resolve \"../../assets/pattern.jpg\" from \"app\\login.tsx\"\n  31 |       >\n  32 |         <ImageBackground\n> 33 |           source={require(\"../../assets/pattern.jpg\")}\n     |                            ^\n  34 |           style={styles.topSection}\n  35 |           imageStyle={styles.backgroundImage}\n  36 |         >","importStack":"\u001b[1mImport stack:\u001b[22m\n\n\u001b[90m \u001b[39mapp\\login.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"../../assets/pattern.jpg\"\u001b[39m\n\n\u001b[90m \u001b[39mapp\\index.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./login\"\u001b[39m\n\n\u001b[90m \u001b[39mApp.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./app/index\"\u001b[39m\n\n\u001b[90m \u001b[39mindex.ts\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./App\"\u001b[39m\n\n\u001b[90m \u001b[39m\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./index.ts\"\u001b[39m\n","filename":null,"targetModuleName":"../../assets/pattern.jpg","originModulePath":"app\\login.tsx"}
+{"_e":"root:init","_t":1780022509286,"format":"v0-jsonl","version":"56.1.12"}
+{"_e":"env:mode","_t":1780022509287,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1780022509289,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1780022509487,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1780022509793,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1780022515717,"atlas":false,"workers":6,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1780022632476,"id":"2","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780022632477,"id":"2","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022632484,"id":"2","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022633213,"id":"2","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1780022633323,"id":"2","progress":0.010000000000000002,"total":3,"current":1}
+{"_e":"metro:bundling:progress","_t":1780022633332,"id":"2","progress":0.04000000000000001,"total":3,"current":2}
+{"_e":"metro:bundling:progress","_t":1780022633437,"id":"2","progress":0.07438016528925619,"total":11,"current":3}
+{"_e":"metro:bundling:progress","_t":1780022633577,"id":"2","progress":0.07438016528925619,"total":20,"current":5}
+{"_e":"metro:bundling:progress","_t":1780022633751,"id":"2","progress":0.09,"total":20,"current":6}
+{"_e":"metro:bundling:progress","_t":1780022633855,"id":"2","progress":0.14792899408284024,"total":26,"current":10}
+{"_e":"metro:bundling:progress","_t":1780022633962,"id":"2","progress":0.2039542143600416,"total":31,"current":14}
+{"_e":"metro:bundling:progress","_t":1780022634073,"id":"2","progress":0.32653061224489793,"total":35,"current":20}
+{"_e":"metro:bundling:progress","_t":1780022634174,"id":"2","progress":0.46814404432132967,"total":38,"current":26}
+{"_e":"metro:bundling:progress","_t":1780022634276,"id":"2","progress":0.46814404432132967,"total":55,"current":34}
+{"_e":"metro:bundling:progress","_t":1780022634379,"id":"2","progress":0.46814404432132967,"total":62,"current":42}
+{"_e":"metro:bundling:progress","_t":1780022634483,"id":"2","progress":0.5847750865051903,"total":68,"current":52}
+{"_e":"metro:bundling:progress","_t":1780022634583,"id":"2","progress":0.6026662049861495,"total":76,"current":59}
+{"_e":"metro:bundling:progress","_t":1780022634684,"id":"2","progress":0.6026662049861495,"total":125,"current":73}
+{"_e":"metro:bundling:progress","_t":1780022634784,"id":"2","progress":0.6026662049861495,"total":143,"current":89}
+{"_e":"metro:bundling:progress","_t":1780022634884,"id":"2","progress":0.6026662049861495,"total":143,"current":106}
+{"_e":"metro:bundling:progress","_t":1780022634985,"id":"2","progress":0.6627629848783695,"total":156,"current":127}
+{"_e":"metro:bundling:progress","_t":1780022635088,"id":"2","progress":0.6627629848783695,"total":183,"current":136}
+{"_e":"metro:bundling:progress","_t":1780022635192,"id":"2","progress":0.6627629848783695,"total":198,"current":155}
+{"_e":"metro:bundling:progress","_t":1780022635298,"id":"2","progress":0.6627629848783695,"total":243,"current":176}
+{"_e":"metro:bundling:progress","_t":1780022635398,"id":"2","progress":0.6627629848783695,"total":253,"current":196}
+{"_e":"metro:bundling:progress","_t":1780022635498,"id":"2","progress":0.8309023668639053,"total":260,"current":237}
+{"_e":"metro:bundling:progress","_t":1780022635601,"id":"2","progress":0.8679804357952486,"total":278,"current":259}
+{"_e":"metro:bundling:progress","_t":1780022635701,"id":"2","progress":0.8805122912366297,"total":292,"current":274}
+{"_e":"metro:bundling:progress","_t":1780022635802,"id":"2","progress":0.9535719111751723,"total":298,"current":291}
+{"_e":"metro:bundling:progress","_t":1780022635903,"id":"2","progress":0.9616649323621227,"total":310,"current":304}
+{"_e":"metro:bundling:progress","_t":1780022636012,"id":"2","progress":0.9936809004967152,"total":316,"current":315}
+{"_e":"metro:bundling:progress","_t":1780022637431,"id":"2","progress":0.999,"total":316,"current":316}
+{"_e":"metro:bundling:failed","_t":1780022637515,"id":"2","message":"Unable to resolve \"../../assets/pattern.jpg\" from \"app\\login.tsx\"\n  31 |       >\n  32 |         <ImageBackground\n> 33 |           source={require(\"../../assets/pattern.jpg\")}\n     |                            ^\n  34 |           style={styles.topSection}\n  35 |           imageStyle={styles.backgroundImage}\n  36 |         >","importStack":"\u001b[1mImport stack:\u001b[22m\n\n\u001b[90m \u001b[39mapp\\login.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"../../assets/pattern.jpg\"\u001b[39m\n\n\u001b[90m \u001b[39mapp\\index.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./login\"\u001b[39m\n\n\u001b[90m \u001b[39mApp.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./app/index\"\u001b[39m\n\n\u001b[90m \u001b[39mindex.ts\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./App\"\u001b[39m\n\n\u001b[90m \u001b[39m\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./index.ts\"\u001b[39m\n","filename":null,"targetModuleName":"../../assets/pattern.jpg","originModulePath":"app\\login.tsx"}
+{"_e":"metro:bundling:started","_t":1780022649160,"id":"4","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780022649160,"id":"4","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022649162,"id":"4","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022649262,"id":"4","progress":0.45889698231009357,"total":124,"current":84}
+{"_e":"metro:bundling:progress","_t":1780022649362,"id":"4","progress":0.8367285619854575,"total":258,"current":236}
+{"_e":"metro:bundling:failed","_t":1780022649457,"id":"4","message":"Unable to resolve \"../../assets/pattern.jpg\" from \"app\\login.tsx\"\n  31 |       >\n  32 |         <ImageBackground\n> 33 |           source={require(\"../../assets/pattern.jpg\")}\n     |                            ^\n  34 |           style={styles.topSection}\n  35 |           imageStyle={styles.backgroundImage}\n  36 |         >","importStack":"\u001b[1mImport stack:\u001b[22m\n\n\u001b[90m \u001b[39mapp\\login.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"../../assets/pattern.jpg\"\u001b[39m\n\n\u001b[90m \u001b[39mapp\\index.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./login\"\u001b[39m\n\n\u001b[90m \u001b[39mApp.tsx\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./app/index\"\u001b[39m\n\n\u001b[90m \u001b[39mindex.ts\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./App\"\u001b[39m\n\n\u001b[90m \u001b[39m\n\u001b[90m |\u001b[39m \u001b[36mimport\u001b[39m \u001b[32m\"./index.ts\"\u001b[39m\n","filename":null,"targetModuleName":"../../assets/pattern.jpg","originModulePath":"app\\login.tsx"}
+{"_e":"metro:bundling:started","_t":1780022703343,"id":"6","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780022703343,"id":"6","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022703345,"id":"6","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780022703446,"id":"6","progress":0.353819857312723,"total":116,"current":69}
+{"_e":"metro:bundling:progress","_t":1780022703546,"id":"6","progress":0.6899713839750261,"total":248,"current":206}
+{"_e":"metro:bundling:progress","_t":1780022703648,"id":"6","progress":0.999,"total":320,"current":320}
+{"_e":"metro:bundling:done","_t":1780022703812,"id":"6","total":320,"ms":468.7728}
+{"_e":"metro:client_log","_t":1780022703974,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780022703975,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1780022703975,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780022711599,"level":"log","data":["--- Login Event ---"]}
+{"_e":"metro:client_log","_t":1780022711599,"level":"log","data":["Email:",""]}
+{"_e":"metro:client_log","_t":1780022711599,"level":"log","data":["Password:",""]}
+{"_e":"metro:bundling:started","_t":1780023006621,"id":"9","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780023006621,"id":"9","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780023006649,"id":"9","total":1,"ms":27.8291}
+{"_e":"metro:client_log","_t":1780023006818,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780023006819,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1780023006819,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780023020815,"level":"log","data":["Email:","nishuavni17@gmail.com"]}
+{"_e":"metro:client_log","_t":1780023020815,"level":"log","data":["Password:","mjhjjha"]}
+{"_e":"metro:bundling:started","_t":1780023151073,"id":"c","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780023151074,"id":"c","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780023151098,"id":"c","total":1,"ms":24.8544}
+{"_e":"metro:client_log","_t":1780023151295,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780023151295,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1780023151295,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780023155956,"level":"log","data":["Email:",""]}
+{"_e":"metro:client_log","_t":1780023155956,"level":"log","data":["Password:",""]}
+{"_e":"root:init","_t":1780023179862,"format":"v0-jsonl","version":"56.1.12"}
+{"_e":"env:mode","_t":1780023179863,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1780023179867,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1780023180193,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1780023180716,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1780023186788,"atlas":false,"workers":6,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1780023191872,"id":"1","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780023191873,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780023191880,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780023191980,"id":"1","progress":0.16563007030827476,"total":86,"current":35}
+{"_e":"metro:bundling:progress","_t":1780023192080,"id":"1","progress":0.4491851516523314,"total":188,"current":126}
+{"_e":"metro:bundling:progress","_t":1780023192180,"id":"1","progress":0.7841490097382353,"total":297,"current":263}
+{"_e":"metro:bundling:done","_t":1780023192313,"id":"1","total":297,"ms":440.9288}
+{"_e":"metro:client_log","_t":1780023192461,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780023192461,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1780023192461,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780023198994,"level":"log","data":["Email:",""]}
+{"_e":"metro:client_log","_t":1780023198994,"level":"log","data":["Password:",""]}
+{"_e":"root:init","_t":1780023398421,"format":"v0-jsonl","version":"56.1.12"}
+{"_e":"env:mode","_t":1780023398424,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1780023398430,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1780023398799,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1780023399178,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1780023405869,"atlas":false,"workers":6,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1780023547402,"id":"1","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780023547402,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780023547410,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780023547513,"id":"1","progress":0.04280618311533888,"total":29,"current":6}
+{"_e":"metro:bundling:progress","_t":1780023547613,"id":"1","progress":0.12641975308641976,"total":90,"current":32}
+{"_e":"metro:bundling:progress","_t":1780023547713,"id":"1","progress":0.43183673469387757,"total":175,"current":115}
+{"_e":"metro:bundling:progress","_t":1780023547815,"id":"1","progress":0.7596784205665491,"total":257,"current":224}
+{"_e":"metro:bundling:progress","_t":1780023547959,"id":"1","progress":0.947607486882293,"total":339,"current":330}
+{"_e":"metro:bundling:done","_t":1780023548043,"id":"1","total":339,"ms":641.0666}
+{"_e":"metro:client_log","_t":1780023548300,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780023548301,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1780023548302,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780023559498,"level":"log","data":["Email:","nishuavni17@gmail.com"]}
+{"_e":"metro:client_log","_t":1780023559499,"level":"log","data":["Password:","Nishu@17"]}
+{"_e":"metro:client_log","_t":1780023562438,"level":"log","data":["Email:","nishuavni17@gmail.com"]}
+{"_e":"metro:client_log","_t":1780023562438,"level":"log","data":["Password:","Nishu@17"]}
+{"_e":"metro:bundling:failed","_t":1780023612370,"id":null,"message":"SyntaxError: C:\\Users\\Asus\\OneDrive\\Desktop\\Mobile_App\\my-app\\app\\login.tsx: 'import' and 'export' may only appear at the top level. (28:0)\n\n  26 |     }\n  27 |   };\n> 28 | export default function LoginScreen({ changeScreen }: any) {\n     | ^\n  29 |   const [email, setEmail] = useState(\"\");\n  30 |   const [password, setPassword] = useState(\"\");\n  31 |","importStack":null,"filename":"app\\login.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780023613270,"id":null,"message":"SyntaxError: C:\\Users\\Asus\\OneDrive\\Desktop\\Mobile_App\\my-app\\app\\login.tsx: 'import' and 'export' may only appear at the top level. (28:0)\n\n  26 |     }\n  27 |   };\n> 28 | export default function LoginScreen({ changeScreen }: any) {\n     | ^\n  29 |   const [email, setEmail] = useState(\"\");\n  30 |   const [password, setPassword] = useState(\"\");\n  31 |","importStack":null,"filename":"app\\login.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1780023614384,"id":null,"message":"SyntaxError: C:\\Users\\Asus\\OneDrive\\Desktop\\Mobile_App\\my-app\\app\\login.tsx: 'import' and 'export' may only appear at the top level. (28:0)\n\n  26 |     }\n  27 |   };\n> 28 | export default function LoginScreen({ changeScreen }: any) {\n     | ^\n  29 |   const [email, setEmail] = useState(\"\");\n  30 |   const [password, setPassword] = useState(\"\");\n  31 |","importStack":null,"filename":"app\\login.tsx","targetModuleName":null,"originModulePath":null}
+{"_e":"root:init","_t":1780023746594,"format":"v0-jsonl","version":"56.1.12"}
+{"_e":"env:mode","_t":1780023746595,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1780023746598,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1780023746886,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1780023747329,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1780023754628,"atlas":false,"workers":6,"host":"::","port":8081}
+{"_e":"root:init","_t":1780023786025,"format":"v0-jsonl","version":"56.1.12"}
+{"_e":"env:mode","_t":1780023786026,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1780023786030,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1780023786273,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1780023786736,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1780023795176,"atlas":false,"workers":6,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1780023795402,"id":"1","platform":"web","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780023795403,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780023795407,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780023796254,"id":"1","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1780023796364,"id":"1","progress":0.010000000000000002,"total":3,"current":1}
+{"_e":"metro:bundling:progress","_t":1780023796380,"id":"1","progress":0.04000000000000001,"total":3,"current":2}
+{"_e":"metro:bundling:progress","_t":1780023796490,"id":"1","progress":0.09467455621301776,"total":13,"current":4}
+{"_e":"metro:bundling:progress","_t":1780023796631,"id":"1","progress":0.09765625,"total":16,"current":5}
+{"_e":"metro:bundling:progress","_t":1780023796656,"id":"1","progress":0.140625,"total":16,"current":6}
+{"_e":"metro:bundling:progress","_t":1780023796764,"id":"1","progress":0.140625,"total":23,"current":7}
+{"_e":"metro:bundling:progress","_t":1780023796911,"id":"1","progress":0.140625,"total":23,"current":8}
+{"_e":"metro:bundling:progress","_t":1780023797018,"id":"1","progress":0.140625,"total":28,"current":10}
+{"_e":"metro:bundling:progress","_t":1780023797150,"id":"1","progress":0.18367346938775508,"total":28,"current":12}
+{"_e":"metro:bundling:progress","_t":1780023797265,"id":"1","progress":0.18367346938775508,"total":39,"current":12}
+{"_e":"metro:bundling:progress","_t":1780023797299,"id":"1","progress":0.18367346938775508,"total":39,"current":13}
+{"_e":"metro:bundling:progress","_t":1780023797407,"id":"1","progress":0.18367346938775508,"total":71,"current":16}
+{"_e":"metro:bundling:progress","_t":1780023797513,"id":"1","progress":0.18367346938775508,"total":71,"current":19}
+{"_e":"metro:bundling:progress","_t":1780023797598,"id":"1","progress":0.18367346938775508,"total":71,"current":20}
+{"_e":"metro:bundling:progress","_t":1780023797700,"id":"1","progress":0.18367346938775508,"total":76,"current":26}
+{"_e":"metro:bundling:progress","_t":1780023797810,"id":"1","progress":0.18367346938775508,"total":77,"current":30}
+{"_e":"metro:bundling:progress","_t":1780023797910,"id":"1","progress":0.18367346938775508,"total":88,"current":37}
+{"_e":"metro:bundling:progress","_t":1780023798014,"id":"1","progress":0.23901234567901233,"total":90,"current":44}
+{"_e":"metro:bundling:progress","_t":1780023798115,"id":"1","progress":0.29248229904206585,"total":98,"current":53}
+{"_e":"metro:bundling:progress","_t":1780023798215,"id":"1","progress":0.29248229904206585,"total":116,"current":61}
+{"_e":"metro:bundling:progress","_t":1780023798315,"id":"1","progress":0.29248229904206585,"total":129,"current":68}
+{"_e":"metro:bundling:progress","_t":1780023798419,"id":"1","progress":0.29248229904206585,"total":148,"current":76}
+{"_e":"metro:bundling:progress","_t":1780023798542,"id":"1","progress":0.29248229904206585,"total":180,"current":83}
+{"_e":"metro:bundling:progress","_t":1780023798707,"id":"1","progress":0.29248229904206585,"total":183,"current":84}
+{"_e":"metro:bundling:progress","_t":1780023798815,"id":"1","progress":0.29248229904206585,"total":188,"current":97}
+{"_e":"metro:bundling:progress","_t":1780023798926,"id":"1","progress":0.40987094426247866,"total":189,"current":121}
+{"_e":"metro:bundling:progress","_t":1780023799026,"id":"1","progress":0.4914443617812732,"total":194,"current":136}
+{"_e":"metro:bundling:progress","_t":1780023799128,"id":"1","progress":0.4914443617812732,"total":204,"current":143}
+{"_e":"metro:bundling:progress","_t":1780023799229,"id":"1","progress":0.5730631496200541,"total":214,"current":162}
+{"_e":"metro:bundling:progress","_t":1780023799333,"id":"1","progress":0.6096828673297054,"total":219,"current":171}
+{"_e":"metro:bundling:progress","_t":1780023799439,"id":"1","progress":0.6574141709276845,"total":222,"current":180}
+{"_e":"metro:bundling:progress","_t":1780023799545,"id":"1","progress":0.6920518727705113,"total":232,"current":193}
+{"_e":"metro:bundling:progress","_t":1780023799651,"id":"1","progress":0.7692152647137865,"total":244,"current":214}
+{"_e":"metro:bundling:progress","_t":1780023799759,"id":"1","progress":0.7706427364372705,"total":262,"current":230}
+{"_e":"metro:bundling:progress","_t":1780023799862,"id":"1","progress":0.7706427364372705,"total":280,"current":242}
+{"_e":"metro:bundling:progress","_t":1780023799963,"id":"1","progress":0.8258664204370576,"total":285,"current":259}
+{"_e":"metro:bundling:progress","_t":1780023800071,"id":"1","progress":0.8944671071531168,"total":295,"current":279}
+{"_e":"metro:bundling:progress","_t":1780023800188,"id":"1","progress":0.8944671071531168,"total":320,"current":294}
+{"_e":"metro:bundling:progress","_t":1780023800291,"id":"1","progress":0.9348327043112209,"total":332,"current":321}
+{"_e":"metro:bundling:progress","_t":1780023800392,"id":"1","progress":0.9367070209637153,"total":342,"current":331}
+{"_e":"metro:bundling:progress","_t":1780023800496,"id":"1","progress":0.982832936979786,"total":348,"current":345}
+{"_e":"metro:bundling:progress","_t":1780023800610,"id":"1","progress":0.9942938775510204,"total":350,"current":349}
+{"_e":"metro:bundling:progress","_t":1780023802187,"id":"1","progress":0.999,"total":350,"current":350}
+{"_e":"metro:bundling:progress","_t":1780023802290,"id":"1","progress":0.999,"total":354,"current":354}
+{"_e":"metro:bundling:done","_t":1780023802430,"id":"1","total":354,"ms":7027.607}
+{"_e":"metro:client_log","_t":1780023802635,"level":"info","data":["%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools","font-weight:bold"]}
+{"_e":"metro:client_log","_t":1780023802635,"level":"warn","data":["\"shadow*\" style props are deprecated. Use \"boxShadow\"."]}
+{"_e":"metro:client_log","_t":1780023802635,"level":"log","data":["Running application \"main\" with appParams:\n","{\"hydrate\": undefined, \"rootTag\": \"#root\"}","\nDevelopment-level warnings: ON.\nPerformance optimizations: OFF."]}
+{"_e":"metro:client_log","_t":1780023814757,"level":"log","data":["Email:","nishuavni17@gmail.com"]}
+{"_e":"metro:client_log","_t":1780023814757,"level":"log","data":["Password:","mhhuuiui"]}
+{"_e":"metro:client_log","_t":1780023816000,"level":"warn","data":["Image: style.resizeMode is deprecated. Please use props.resizeMode."]}
+{"_e":"metro:bundling:started","_t":1780023931267,"id":"9","platform":"android","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780023931267,"id":"9","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780023931269,"id":"9","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780023931435,"id":"9","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1780023931550,"id":"9","progress":0.1111111111111111,"total":12,"current":4}
+{"_e":"metro:bundling:progress","_t":1780023931665,"id":"9","progress":0.1296,"total":25,"current":9}
+{"_e":"metro:bundling:progress","_t":1780023931767,"id":"9","progress":0.1296,"total":50,"current":16}
+{"_e":"metro:bundling:progress","_t":1780023931871,"id":"9","progress":0.1296,"total":70,"current":19}
+{"_e":"metro:bundling:progress","_t":1780023931986,"id":"9","progress":0.1296,"total":173,"current":25}
+{"_e":"metro:bundling:progress","_t":1780023932053,"id":"9","progress":0.1296,"total":173,"current":26}
+{"_e":"metro:bundling:progress","_t":1780023932175,"id":"9","progress":0.1296,"total":174,"current":36}
+{"_e":"metro:bundling:progress","_t":1780023932279,"id":"9","progress":0.1296,"total":192,"current":52}
+{"_e":"metro:bundling:progress","_t":1780023932380,"id":"9","progress":0.1296,"total":210,"current":64}
+{"_e":"metro:bundling:progress","_t":1780023932493,"id":"9","progress":0.1296,"total":215,"current":73}
+{"_e":"metro:bundling:progress","_t":1780023932593,"id":"9","progress":0.1296,"total":218,"current":77}
+{"_e":"metro:bundling:progress","_t":1780023932695,"id":"9","progress":0.13338374291115312,"total":230,"current":84}
+{"_e":"metro:bundling:progress","_t":1780023932823,"id":"9","progress":0.14512471655328796,"total":252,"current":96}
+{"_e":"metro:bundling:progress","_t":1780023932924,"id":"9","progress":0.15206988566061924,"total":259,"current":101}
+{"_e":"metro:bundling:progress","_t":1780023933028,"id":"9","progress":0.16244271277595454,"total":263,"current":106}
+{"_e":"metro:bundling:progress","_t":1780023933128,"id":"9","progress":0.16748774711566472,"total":281,"current":115}
+{"_e":"metro:bundling:progress","_t":1780023933228,"id":"9","progress":0.19919147786135763,"total":298,"current":133}
+{"_e":"metro:bundling:progress","_t":1780023933331,"id":"9","progress":0.22215911395999838,"total":314,"current":148}
+{"_e":"metro:bundling:progress","_t":1780023933435,"id":"9","progress":0.25617260717377394,"total":326,"current":165}
+{"_e":"metro:bundling:progress","_t":1780023933535,"id":"9","progress":0.36,"total":340,"current":204}
+{"_e":"metro:bundling:progress","_t":1780023933636,"id":"9","progress":0.37715619092627595,"total":368,"current":226}
+{"_e":"metro:bundling:progress","_t":1780023933735,"id":"9","progress":0.40742417383431423,"total":376,"current":240}
+{"_e":"metro:bundling:progress","_t":1780023933836,"id":"9","progress":0.42960213697012,"total":386,"current":253}
+{"_e":"metro:bundling:progress","_t":1780023933948,"id":"9","progress":0.4389878424615982,"total":406,"current":269}
+{"_e":"metro:bundling:progress","_t":1780023934052,"id":"9","progress":0.4565376186997808,"total":407,"current":275}
+{"_e":"metro:bundling:progress","_t":1780023934152,"id":"9","progress":0.4565376186997808,"total":429,"current":284}
+{"_e":"metro:bundling:progress","_t":1780023934252,"id":"9","progress":0.4565376186997808,"total":449,"current":303}
+{"_e":"metro:bundling:progress","_t":1780023934376,"id":"9","progress":0.46077060282728616,"total":467,"current":317}
+{"_e":"metro:bundling:progress","_t":1780023934476,"id":"9","progress":0.46784462376977964,"total":481,"current":329}
+{"_e":"metro:bundling:progress","_t":1780023934579,"id":"9","progress":0.4931673195063435,"total":487,"current":342}
+{"_e":"metro:bundling:progress","_t":1780023934686,"id":"9","progress":0.5184,"total":500,"current":360}
+{"_e":"metro:bundling:progress","_t":1780023934786,"id":"9","progress":0.5184,"total":510,"current":367}
+{"_e":"metro:bundling:progress","_t":1780023934887,"id":"9","progress":0.519740400216333,"total":516,"current":372}
+{"_e":"metro:bundling:progress","_t":1780023934987,"id":"9","progress":0.519740400216333,"total":516,"current":372}
+{"_e":"metro:bundling:progress","_t":1780023935087,"id":"9","progress":0.519740400216333,"total":516,"current":372}
+{"_e":"metro:bundling:progress","_t":1780023935237,"id":"9","progress":0.519740400216333,"total":516,"current":372}
+{"_e":"metro:bundling:progress","_t":1780023935346,"id":"9","progress":0.5802266191228805,"total":533,"current":406}
+{"_e":"metro:bundling:progress","_t":1780023935446,"id":"9","progress":0.600769060681859,"total":538,"current":417}
+{"_e":"metro:bundling:progress","_t":1780023935546,"id":"9","progress":0.6488376399292989,"total":545,"current":439}
+{"_e":"metro:bundling:progress","_t":1780023935648,"id":"9","progress":0.6969674012931447,"total":551,"current":460}
+{"_e":"metro:bundling:progress","_t":1780023935748,"id":"9","progress":0.7386705624543463,"total":555,"current":477}
+{"_e":"metro:bundling:progress","_t":1780023935849,"id":"9","progress":0.773401740355113,"total":564,"current":496}
+{"_e":"metro:bundling:progress","_t":1780023935961,"id":"9","progress":0.7932619778592735,"total":567,"current":505}
+{"_e":"metro:bundling:progress","_t":1780023936061,"id":"9","progress":0.7979624423437541,"total":581,"current":519}
+{"_e":"metro:bundling:progress","_t":1780023936162,"id":"9","progress":0.8450095062646874,"total":582,"current":535}
+{"_e":"metro:bundling:progress","_t":1780023936277,"id":"9","progress":0.8511149655930801,"total":594,"current":548}
+{"_e":"metro:bundling:progress","_t":1780023936393,"id":"9","progress":0.8611342586747248,"total":597,"current":554}
+{"_e":"metro:bundling:progress","_t":1780023936502,"id":"9","progress":0.8777386563062218,"total":602,"current":564}
+{"_e":"metro:bundling:progress","_t":1780023936610,"id":"9","progress":0.8777386563062218,"total":615,"current":573}
+{"_e":"metro:bundling:progress","_t":1780023936721,"id":"9","progress":0.8777386563062218,"total":622,"current":579}
+{"_e":"metro:bundling:progress","_t":1780023936826,"id":"9","progress":0.8777386563062218,"total":634,"current":588}
+{"_e":"metro:bundling:progress","_t":1780023936930,"id":"9","progress":0.8777386563062218,"total":645,"current":602}
+{"_e":"metro:bundling:progress","_t":1780023937029,"id":"9","progress":0.8921370082217279,"total":649,"current":613}
+{"_e":"metro:bundling:progress","_t":1780023937129,"id":"9","progress":0.8987271928101825,"total":654,"current":620}
+{"_e":"metro:bundling:progress","_t":1780023937229,"id":"9","progress":0.9137965281178112,"total":658,"current":629}
+{"_e":"metro:bundling:progress","_t":1780023937333,"id":"9","progress":0.931415373916888,"total":659,"current":636}
+{"_e":"metro:bundling:progress","_t":1780023937435,"id":"9","progress":0.9465179997096821,"total":664,"current":646}
+{"_e":"metro:bundling:progress","_t":1780023937536,"id":"9","progress":0.9583379501385042,"total":665,"current":651}
+{"_e":"metro:bundling:progress","_t":1780023937637,"id":"9","progress":0.9761202644085528,"total":666,"current":658}
+{"_e":"metro:bundling:progress","_t":1780023937745,"id":"9","progress":0.9820631442253064,"total":666,"current":660}
+{"_e":"metro:bundling:progress","_t":1780023938572,"id":"9","progress":0.9850413476539602,"total":666,"current":661}
+{"_e":"metro:bundling:progress","_t":1780023938677,"id":"9","progress":0.9850413476539602,"total":673,"current":666}
+{"_e":"metro:bundling:progress","_t":1780023938781,"id":"9","progress":0.9850413476539602,"total":713,"current":686}
+{"_e":"metro:bundling:progress","_t":1780023938890,"id":"9","progress":0.9850413476539602,"total":736,"current":707}
+{"_e":"metro:bundling:progress","_t":1780023938992,"id":"9","progress":0.9850413476539602,"total":747,"current":718}
+{"_e":"metro:bundling:progress","_t":1780023939093,"id":"9","progress":0.9850413476539602,"total":753,"current":731}
+{"_e":"metro:bundling:progress","_t":1780023939192,"id":"9","progress":0.9850413476539602,"total":758,"current":742}
+{"_e":"metro:bundling:progress","_t":1780023939294,"id":"9","progress":0.9947780768080653,"total":765,"current":763}
+{"_e":"metro:bundling:progress","_t":1780023940279,"id":"9","progress":0.9973873296595327,"total":765,"current":764}
+{"_e":"metro:bundling:progress","_t":1780023940385,"id":"9","progress":0.999,"total":776,"current":776}
+{"_e":"metro:bundling:done","_t":1780023940637,"id":"9","total":776,"ms":9369.617}
+{"_e":"metro:client_log","_t":1780023975907,"level":"log","data":["Email:","nishu"]}
+{"_e":"metro:client_log","_t":1780023975951,"level":"log","data":["Password:","12456"]}
+{"_e":"metro:bundling:started","_t":1780024186539,"id":"b","platform":"android","environment":null,"entry":"index.ts"}
+{"_e":"metro:bundling:progress","_t":1780024186539,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1780024186541,"id":"b","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1780024186659,"id":"b","total":1,"ms":119.6704}
+{"_e":"metro:client_log","_t":1780024202500,"level":"log","data":["Email:","Ryh"]}
+{"_e":"metro:client_log","_t":1780024202546,"level":"log","data":["Password:","1335"]}
